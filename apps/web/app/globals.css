@@ -1,0 +1,8 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+body { max-width: 640px; margin: 48px auto; padding: 0 16px; line-height: 1.5; }
+form.add { display: flex; gap: 8px; margin: 24px 0; }
+input[type='text'] { flex: 1; padding: 8px 10px; border: 1px solid #8884; border-radius: 6px; font: inherit; }
+button { padding: 8px 14px; border: 1px solid #8886; border-radius: 6px; background: transparent; font: inherit; cursor: pointer; }
+ul { list-style: none; padding: 0; }
+li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid #8883; }
+small { opacity: 0.7; }
